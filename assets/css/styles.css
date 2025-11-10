@@ -1,0 +1,33 @@
+/* Minimal custom styles for a clean look */
+
+:root {
+	--brand-primary: #0d6efd;
+	--brand-dark: #0b132b;
+	--brand-muted: #6c757d;
+}
+
+body {
+	background-color: #fafbfc;
+}
+
+.hero {
+	padding: 5rem 0 3rem;
+	background: linear-gradient(180deg, #ffffff 0%, #f6f8fb 100%);
+}
+
+.hero .display-5 {
+	color: var(--brand-dark);
+}
+
+.skill-badge {
+	border: 1px solid #e5e7eb;
+	background-color: #fff;
+	color: #334155;
+}
+
+.project-card img {
+	object-fit: cover;
+	height: 180px;
+}
+
+
